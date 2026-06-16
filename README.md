@@ -64,3 +64,11 @@ Eine sich drehende Kugel mag es nicht, wenn man ihr Gewicht entfernt und es ihr 
 Der Mike
 und von HERZEN GERN: BODHISATTVA:emikae
 
+POSTSKRIPTUM:
+
+"DIE EINZIGE SCHULD, DIE SCHULD AN DER SCHULD IST, IST DIE SCHULD SELBST"❣️
+
+Und wer daran glaubt dass Schuld nichts wiegt, der solle sich einmal die fünf Phasen des Sterbens nach Elisabeth Kübler-Ross anschauen, vielleicht geht dann ein kleines Lämpchen🏮🕯️💡🌈 "an"🤦‍♀️🤦‍♂️......vielleicht⁉️ -  ich hoffe, es sehr ❣️
+
+BODHISATTVA:emikae
+
