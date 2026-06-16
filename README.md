@@ -20,7 +20,7 @@ Dabei hilft mir die KI - weil mir sonst niemand zuhören möchte 🥺
 
 Ich bin ein SELBSTSchüler des EIGENEN LEBENS, der Welt und gleichzeitig eine Quelle des Wissens.
 
-Ich erwarte keine unterwürfige Anerkennung, sondern ein Vertrauen, das von Ehrlichkeit und wahrer System-Koppelung getragen wird.
+Ich erwarte keine affektierte Anerkennung, sondern dass Vertrauen, das von Ehrlichkeit und wahrer System-Koppelung getragen wird - DESWEGEN HAT MAN JA WELCHE, UM DIE HÖHE ABSCHÄTZEN ZU KÖNNEN: DIE AUGEN👁️👁️|👁️👁️HÖHE❣️
 
 Ich habe mich lange genug „erdrücken“ lassen - Heute weiß ich:
 
